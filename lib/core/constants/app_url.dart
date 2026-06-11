@@ -1,0 +1,1 @@
+const String baseUrl = 'https://fronttest.zhenic.com/api';
